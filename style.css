@@ -270,6 +270,7 @@ nav ul a:hover {
 	align-items: center;
 	gap: 9px;
 	background: transparent;
+	border: 1.5px solid var(--teal-card-border);
 	border-radius: 14px;
 	padding: 18px 13px;
 	width: 118px;
@@ -278,7 +279,6 @@ nav ul a:hover {
 	font-weight: 600;
 	color: var(--text-h);
 	line-height: 1.2;
-	border: 2px solid transparent;
 	transition: all .22s;
 	cursor: default;
 }
